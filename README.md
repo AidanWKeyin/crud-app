@@ -1,2 +1,2 @@
 # crud-app
-No sap due to no compatibility 
+No SQL due to no compatibility 
